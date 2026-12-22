@@ -1,60 +1,60 @@
-## Iman Khazrak  
+# Hi, I'm Iman Khazrak 👋
 
-[![Linkedin](https://img.shields.io/badge/-blue?label=Linkedin&style=social&logo=Linkedin)](https://www.linkedin.com/in/iman-khazrak/)   ![Google Scholar](https://img.shields.io/badge/-red?label=Google%20Scholar&style=social&logo=Google%20Scholar)
+**Ph.D. Candidate in Data Science, Bowling Green State University** (expected May 2027)
+Applied AI scientist and educator working on **generative AI, diffusion models, and LLMs for healthcare**, with a focus on small and imbalanced medical datasets.
 
-## My brief CV    
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?hl=en&user=X1IhPisAAAAJ)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0001--7087--2283-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-7087-2283)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iman-khazrak/)
+[![Email](https://img.shields.io/badge/ikhazra@bgsu.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ikhazra@bgsu.edu)
 
-- **Data Science Ph.D. Candidate**
-- **MSc in Applied Statistics and Operation Research**
-- **MSc in Physics**
+---
 
-- **Internship**: I did a summer internship at [Fisrt Solar](https://www.firstsolar.com/). For my project, I harnessed the power of ML techniques to develop actionable models and analytics for the benefit of DE rganizations.  
+## 🔬 Research
 
-## Skills 
+- **Diffusion models for medical imaging**: DDPM-based augmentation that took 9-class lesion classification from under 35% to over 85% accuracy under extreme data scarcity.
+- **Efficient diffusion and noise scheduling**: mutual-information and log-SNR guided noise schedules; stability-aware discretization of aggressive DDPM schedules (ACDSA 2027).
+- **Parameter-efficient fine-tuning**: LoRA-Diffusion and LoRA rank trade-offs in diffusion fine-tuning (ICAI 2026).
+- **LLMs for clinical prediction**: prompting vs. fine-tuning vs. classical ML for next-visit prediction on MIMIC-III/IV (IEEE Healthcom 2026).
+- **Trustworthy ML**: knowledge-graph repair for drug-target interaction (IEEE BIBM 2026), adaptive gradient-norm weighting for domain adversarial training (IJDSA 2026), data-leakage auditing (LeakageLens) and predictive maintenance (FailureLens).
 
-| Skills | Selected programming languages and Libraries |
+## 📌 Selected projects
+
+| Project | What it does |
 | :--- | :--- |
-| Deep Learning | [![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat-square&logo=TensorFlow&color=353535)](https://www.tensorflow.org/)  [![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat-square&logo=PyTorch&color=353535)](https://pytorch.org/)  [![Keras](https://img.shields.io/badge/-Keras-05122A?style=flat-square&logo=Keras&color=353535)](https://keras.io/)  [![caret](https://img.shields.io/badge/-caret-05122A?style=flat-square&logo=R&color=353535)](https://topepo.github.io/caret/index.html)  ![GenAI](https://img.shields.io/badge/GenAI-8A2BE2) |
-| Machine Learning | [![scikit-learn](https://img.shields.io/badge/-scikit--learn-05122A?style=flat-square&logo=scikit-learn&color=353535)](https://scikit-learn.org/)  [![caret](https://img.shields.io/badge/-caret-05122A?style=flat-square&logo=R&color=353535)](https://topepo.github.io/caret/index.html)|
-| Python |  [![Python](https://img.shields.io/badge/-Python-05122A?style=flat-square&logo=Python&color=353535)](https://www.python.org/)  [![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat-square&logo=Pandas&color=353535)](https://pandas.pydata.org/)  [![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat-square&logo=NumPy&color=353535)](https://numpy.org/)  [![Statsmodels](https://img.shields.io/badge/-Statsmodels-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/)  [![datetime](https://img.shields.io/badge/-datetime-05122A?style=flat-square&logo=Python&color=353535)](https://docs.python.org/3/library/datetime.html)  [![ipywidgets](https://img.shields.io/badge/-ipywidgets-05122A?style=flat-square&logo=Jupyter&color=353535)](https://ipywidgets.readthedocs.io/)  [![math](https://img.shields.io/badge/-math-05122A?style=flat-square&logo=Python&color=353535)](https://docs.python.org/3/library/math.html)  [![GeoPandas](https://img.shields.io/badge/-GeoPandas-05122A?style=flat-square&logo=Python&color=353535)](https://geopandas.org/)  [![fastparquet](https://img.shields.io/badge/-fastparquet-05122A?style=flat-square&logo=Python&color=353535)](https://fastparquet.readthedocs.io/)|
-| R  | [![R](https://img.shields.io/badge/-R-05122A?style=flat-square&logo=R&color=353535)](https://www.r-project.org/)   [![dplyr](https://img.shields.io/badge/-dplyr-05122A?style=flat-square&logo=R&color=353535)](https://dplyr.tidyverse.org/)   [![caret](https://img.shields.io/badge/-caret-05122A?style=flat-square&logo=R&color=353535)](https://topepo.github.io/caret/index.html)   [![ggplot2](https://img.shields.io/badge/-ggplot2-05122A?style=flat-square&logo=R&color=353535)](https://ggplot2.tidyverse.org/)   |
-| SQL |  [![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat-square&logo=MySQL&color=353535)](https://www.mysql.com/)   [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat-square&logo=PostgreSQL&color=353535)](https://www.postgresql.org/)  |
-| Visualization | [![Matplotlib](https://img.shields.io/badge/-Matplotlib-05122A?style=flat-square&logo=Python&color=353535)](https://matplotlib.org/)   [![Seaborn](https://img.shields.io/badge/-Seaborn-05122A?style=flat-square&logo=Python&color=353535)](https://seaborn.pydata.org/)   [![ggplot2](https://img.shields.io/badge/-ggplot2-05122A?style=flat-square&logo=R&color=353535)](https://ggplot2.tidyverse.org/)  |
-| Editors |  [![Google Colab](https://img.shields.io/badge/-Google%20Colab-05122A?style=flat-square&logo=Google%20Colab&color=353535)](https://colab.research.google.com/)  [![JupyterLab](https://img.shields.io/badge/-JupyterLab-05122A?style=flat-square&logo=Jupyter&color=353535)](https://jupyter.org/)   [![Jupyter Notebook](https://img.shields.io/badge/-Jupyter%20Notebook-05122A?style=flat-square&logo=Jupyter&color=353535)](https://jupyter.org/)   [![VS Code](https://img.shields.io/badge/-VS%20Code-05122A?style=flat-square&logo=Visual%20Studio%20Code&color=353535)](https://code.visualstudio.com/)   [![PyCharm](https://img.shields.io/badge/-PyCharm-05122A?style=flat-square&logo=PyCharm&color=353535)](https://www.jetbrains.com/pycharm/)  |
-| Git |  [![Git](https://img.shields.io/badge/-Git-05122A?style=flat-square&logo=Git&color=353535)](https://git-scm.com/)   [![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat-square&logo=GitHub&color=353535)](https://github.com/)   [![GitLab](https://img.shields.io/badge/-GitLab-05122A?style=flat-square&logo=GitLab&color=353535)](https://gitlab.com/)  |
-| Image Processing |  [![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat-square&logo=OpenCV&color=353535)](https://opencv.org/)   [![Pillow](https://img.shields.io/badge/-Pillow-05122A?style=flat-square&logo=Python&color=353535)](https://python-pillow.org/)   [![scikit-image](https://img.shields.io/badge/-scikit--image-05122A?style=flat-square&logo=scikit-learn&color=353535)](https://scikit-image.org/)  |
-| Time Series Analysis &nbsp; |   [![TSA](https://img.shields.io/badge/-TSA-05122A?style=flat-square&logo=R&color=353535)](https://www.rdocumentation.org/packages/TSA/versions/1.3)   [![Statsmodels](https://img.shields.io/badge/-Statsmodels-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/)   [![ARIMA](https://img.shields.io/badge/-ARIMA-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html)    [![SARIMA](https://img.shields.io/badge/-SARIMA-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/stable/generated/statsmodels.tsa.statespace.sarimax.SARIMAX.html)   [![LSTM](https://img.shields.io/badge/-LSTM-05122A?style=flat-square&logo=Python&color=353535)](https://www.tensorflow.org/api_docs/python/tf/keras/layers/LSTM)|
-| ArcGIS | [![ArcGIS](https://img.shields.io/badge/-ArcGIS-05122A?style=flat-square&logo=ArcGIS&color=353535)](https://www.arcgis.com/) |
-| Package Manager |  [![Conda](https://img.shields.io/badge/-Conda-05122A?style=flat-square&logo=Anaconda&color=353535)](https://docs.conda.io/) [![Venv](https://img.shields.io/badge/-Venv-05122A?style=flat-square&logo=Python&color=353535)](https://docs.python.org/3/library/venv.html) [![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat-square&logo=Docker&color=353535)](https://www.docker.com/)
+| ECG-Robust-Classification-mitbih | CNN + Transformer for ECG arrhythmia (MIT-BIH, 5 AAMI classes): 98.77% accuracy, 0.932 macro-F1, tested under noise, missing signal and jitter |
+| DDPM medical augmentation | DDPM vs. PGGAN synthetic images for small, imbalanced medical datasets |
+| MI-guided noise scheduling | Information-theoretic analysis and design of DDPM noise schedules |
+| LoRA-Diffusion | Low-rank trajectory decomposition for parameter-efficient diffusion fine-tuning |
+| AWD | Gradient-norm based dynamic weighting for DAN/DANN domain adaptation |
+| LLM-EHR | Prompted and fine-tuned LLM pipelines for next-visit diagnosis on MIMIC-III/IV |
 
-<!--
-## Iman Khazrak  
+## 📄 Recent publications
 
-[![Personal Website](https://img.shields.io/badge/-Imankhazrak.com-0070C0?style=flat&link=https://imankhazrak.com/)](https://imankhazrak.com/)   [![Linkedin](https://img.shields.io/badge/-blue?label=Linkedin&style=social&logo=Linkedin)](https://www.linkedin.com/in/iman-khazrak/)   [![Google Scholar](https://img.shields.io/badge/-red?label=Google%20Scholar&style=social&logo=Google%20Scholar)](https://scholar.google.com/citations?user=X1IhPisAAAAJ)   [![ResearchGate](https://img.shields.io/badge/-blue?label=ResearchGate&style=social&logo=ResearchGate)](https://www.researchgate.net/profile/Iman-Khazrak)   [![ORCID](https://img.shields.io/badge/-green?label=ORCID&style=social&logo=ORCID)](https://orcid.org/0000-0001-7087-2283)   [![Twitter Badge](https://img.shields.io/badge/-1da1f2?label=Twitter&style=social&logo=twitter&link=https://twitter.com/Mostafa_MR_)](https://twitter.com/ImanKhazrak)   [![Gmail](https://img.shields.io/badge/-green?label=Gmail&style=social&logo=Gmail)](mailto:iman.khazrak.ik@gmail.com)   [![GitLab](https://img.shields.io/badge/-green?label=GitLab&style=social&logo=Gitlab)](https://gitlab.com/iman.khazrak.ik)   [![GitHub](https://img.shields.io/badge/-green?label=GitHub&style=social&logo=Github)](https://github.com/imankhazrak)     
+- Khazrak et al. (2026). *Adaptive gradient-norm weighting for improved domain adversarial training.* Int. J. Data Science and Analytics. [DOI](https://doi.org/10.1007/s41060-026-01234-2)
+- Khazrak et al. (2025). *Feasibility of improving vocal fold pathology image classification with synthetic images generated by DDPM-based GenAI.* Eur. Arch. Oto-Rhino-Laryngology. [DOI](https://doi.org/10.1007/s00405-025-09443-4)
+- Khazrak et al. (2025). *Addressing small and imbalanced medical image datasets using generative models: DDPM vs. PGGANs.* Artificial Intelligence and Applications. [DOI](https://doi.org/10.47852/bonviewAIA52026661)
+- Khazrak et al. (2026). *LoRA-Diffusion: Parameter-efficient fine-tuning via low-rank trajectory decomposition.* ICAI'26. [arXiv](https://doi.org/10.48550/arXiv.2608.12328)
 
+Full list on [Google Scholar](https://scholar.google.com/citations?hl=en&user=X1IhPisAAAAJ).
 
-## My brief CV    
+## 🛠️ Tools
 
-- **Data Science Ph.D. Candidate**
-- **MSc in Applied Statistics and Operation Research**
-- **MSc in Physics**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white)
 
-- **Internship**: I did a summer internship at [Fisrt Solar](https://www.firstsolar.com/). For my project, I harnessed the power of ML techniques to develop actionable models and analytics for the benefit of DE rganizations.  
+## 🎓 Teaching
 
-## Skills 
+17 years of teaching (11 as university instructor of record in physics); three-time Best Physics Teacher of the Year. Building a Data Mining course site for Spring 2027.
 
-| Skills | Selected programming languages and Libraries |
-| :--- | :--- |
-| Deep Learning | [![TensorFlow](https://img.shields.io/badge/-TensorFlow-05122A?style=flat-square&logo=TensorFlow&color=353535)](https://www.tensorflow.org/)  [![PyTorch](https://img.shields.io/badge/-PyTorch-05122A?style=flat-square&logo=PyTorch&color=353535)](https://pytorch.org/)  [![Keras](https://img.shields.io/badge/-Keras-05122A?style=flat-square&logo=Keras&color=353535)](https://keras.io/)  [![caret](https://img.shields.io/badge/-caret-05122A?style=flat-square&logo=R&color=353535)](https://topepo.github.io/caret/index.html)  ![GenAI](https://img.shields.io/badge/GenAI-8A2BE2) |
-| Machine Learning | [![scikit-learn](https://img.shields.io/badge/-scikit--learn-05122A?style=flat-square&logo=scikit-learn&color=353535)](https://scikit-learn.org/)  [![caret](https://img.shields.io/badge/-caret-05122A?style=flat-square&logo=R&color=353535)](https://topepo.github.io/caret/index.html)|
-| Python |  [![Python](https://img.shields.io/badge/-Python-05122A?style=flat-square&logo=Python&color=353535)](https://www.python.org/)  [![Pandas](https://img.shields.io/badge/-Pandas-05122A?style=flat-square&logo=Pandas&color=353535)](https://pandas.pydata.org/)  [![NumPy](https://img.shields.io/badge/-NumPy-05122A?style=flat-square&logo=NumPy&color=353535)](https://numpy.org/)  [![Statsmodels](https://img.shields.io/badge/-Statsmodels-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/)  [![datetime](https://img.shields.io/badge/-datetime-05122A?style=flat-square&logo=Python&color=353535)](https://docs.python.org/3/library/datetime.html)  [![ipywidgets](https://img.shields.io/badge/-ipywidgets-05122A?style=flat-square&logo=Jupyter&color=353535)](https://ipywidgets.readthedocs.io/)  [![math](https://img.shields.io/badge/-math-05122A?style=flat-square&logo=Python&color=353535)](https://docs.python.org/3/library/math.html)  [![GeoPandas](https://img.shields.io/badge/-GeoPandas-05122A?style=flat-square&logo=Python&color=353535)](https://geopandas.org/)  [![fastparquet](https://img.shields.io/badge/-fastparquet-05122A?style=flat-square&logo=Python&color=353535)](https://fastparquet.readthedocs.io/)|
-| R  | [![R](https://img.shields.io/badge/-R-05122A?style=flat-square&logo=R&color=353535)](https://www.r-project.org/)   [![dplyr](https://img.shields.io/badge/-dplyr-05122A?style=flat-square&logo=R&color=353535)](https://dplyr.tidyverse.org/)   [![caret](https://img.shields.io/badge/-caret-05122A?style=flat-square&logo=R&color=353535)](https://topepo.github.io/caret/index.html)   [![ggplot2](https://img.shields.io/badge/-ggplot2-05122A?style=flat-square&logo=R&color=353535)](https://ggplot2.tidyverse.org/)   |
-| SQL |  [![MySQL](https://img.shields.io/badge/-MySQL-05122A?style=flat-square&logo=MySQL&color=353535)](https://www.mysql.com/)   [![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat-square&logo=PostgreSQL&color=353535)](https://www.postgresql.org/)  |
-| Visualization | [![Matplotlib](https://img.shields.io/badge/-Matplotlib-05122A?style=flat-square&logo=Python&color=353535)](https://matplotlib.org/)   [![Seaborn](https://img.shields.io/badge/-Seaborn-05122A?style=flat-square&logo=Python&color=353535)](https://seaborn.pydata.org/)   [![ggplot2](https://img.shields.io/badge/-ggplot2-05122A?style=flat-square&logo=R&color=353535)](https://ggplot2.tidyverse.org/)  |
-| Editors |  [![Google Colab](https://img.shields.io/badge/-Google%20Colab-05122A?style=flat-square&logo=Google%20Colab&color=353535)](https://colab.research.google.com/)  [![JupyterLab](https://img.shields.io/badge/-JupyterLab-05122A?style=flat-square&logo=Jupyter&color=353535)](https://jupyter.org/)   [![Jupyter Notebook](https://img.shields.io/badge/-Jupyter%20Notebook-05122A?style=flat-square&logo=Jupyter&color=353535)](https://jupyter.org/)   [![VS Code](https://img.shields.io/badge/-VS%20Code-05122A?style=flat-square&logo=Visual%20Studio%20Code&color=353535)](https://code.visualstudio.com/)   [![PyCharm](https://img.shields.io/badge/-PyCharm-05122A?style=flat-square&logo=PyCharm&color=353535)](https://www.jetbrains.com/pycharm/)  |
-| Git |  [![Git](https://img.shields.io/badge/-Git-05122A?style=flat-square&logo=Git&color=353535)](https://git-scm.com/)   [![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat-square&logo=GitHub&color=353535)](https://github.com/)   [![GitLab](https://img.shields.io/badge/-GitLab-05122A?style=flat-square&logo=GitLab&color=353535)](https://gitlab.com/)  |
-| Image Processing |  [![OpenCV](https://img.shields.io/badge/-OpenCV-05122A?style=flat-square&logo=OpenCV&color=353535)](https://opencv.org/)   [![Pillow](https://img.shields.io/badge/-Pillow-05122A?style=flat-square&logo=Python&color=353535)](https://python-pillow.org/)   [![scikit-image](https://img.shields.io/badge/-scikit--image-05122A?style=flat-square&logo=scikit-learn&color=353535)](https://scikit-image.org/)  |
-| Time Series Analysis &nbsp; |   [![TSA](https://img.shields.io/badge/-TSA-05122A?style=flat-square&logo=R&color=353535)](https://www.rdocumentation.org/packages/TSA/versions/1.3)   [![Statsmodels](https://img.shields.io/badge/-Statsmodels-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/)   [![ARIMA](https://img.shields.io/badge/-ARIMA-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/stable/generated/statsmodels.tsa.arima.model.ARIMA.html)    [![SARIMA](https://img.shields.io/badge/-SARIMA-05122A?style=flat-square&logo=Python&color=353535)](https://www.statsmodels.org/stable/generated/statsmodels.tsa.statespace.sarimax.SARIMAX.html)   [![LSTM](https://img.shields.io/badge/-LSTM-05122A?style=flat-square&logo=Python&color=353535)](https://www.tensorflow.org/api_docs/python/tf/keras/layers/LSTM)|
-| ArcGIS | [![ArcGIS](https://img.shields.io/badge/-ArcGIS-05122A?style=flat-square&logo=ArcGIS&color=353535)](https://www.arcgis.com/) |
-| Package Manager |  [![Conda](https://img.shields.io/badge/-Conda-05122A?style=flat-square&logo=Anaconda&color=353535)](https://docs.conda.io/) [![Venv](https://img.shields.io/badge/-Venv-05122A?style=flat-square&logo=Python&color=353535)](https://docs.python.org/3/library/venv.html) [![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat-square&logo=Docker&color=353535)](https://www.docker.com/)
--->
+---
+*Open to faculty and applied research positions starting 2027.*
